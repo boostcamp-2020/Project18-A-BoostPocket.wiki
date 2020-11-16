@@ -26,12 +26,6 @@
 
 ***
 
-<details><summary><strong>Documents</strong></summary>
-
-- [-]()
-
-</details>
-
 <details><summary>학습거리 📝</summary>
 
 - [-]()
