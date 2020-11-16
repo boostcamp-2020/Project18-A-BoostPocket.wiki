@@ -38,7 +38,7 @@
 
 </details>
 
-<details><summary>개발 중 이슈 📌</summary>
+<details><summary>Trouble Shooting</summary>
 
 - [-]()
 
