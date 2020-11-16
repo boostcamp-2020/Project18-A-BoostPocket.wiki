@@ -12,21 +12,9 @@
 
 </details>
 
-<details><summary>회의</summary>
-
-<br>
-
-<details><summary>오프라인 회의</summary>
-
-- [-]()
-
-</details>
-
 <details><summary>스프린트 계획 회의</summary>
 
 - [-]()
-
-</details>
 
 </details>
 
