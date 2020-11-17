@@ -12,6 +12,12 @@
 
 </details>
 
+<details><summary>프로젝트 상세</summary>
+
+- [기능정의서](https://docs.google.com/spreadsheets/d/19Urencx8R7EFYPD1Mnh1Hqx5l-yV6KTE54ZrKQ7p0JY/edit#gid=0)
+
+</details>
+
 <details><summary>스프린트 계획 회의</summary>
 
 - [-]()
