@@ -18,6 +18,12 @@
 - [프로젝트 기획서](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 </details>
 
+<details><summary>회의</summary>
+
+- [-]()
+
+</details>
+
 <details><summary>스프린트 계획 회의</summary>
 
 - [-]()
