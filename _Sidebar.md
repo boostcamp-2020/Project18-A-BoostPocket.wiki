@@ -1,4 +1,4 @@
-# (팀 이름)
+# BoostPocket 🏖
 
 <details><summary>🧑🏻‍💻 규칙 👩🏻‍💻</summary>
 
