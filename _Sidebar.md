@@ -6,7 +6,7 @@
 
 </details>
 
-<details><summary>스크럼 🗣</summary>
+<details><summary>데일리 스크럼 🗣</summary>
 
 - [201117 Day 2](https://github.com/boostcamp-2020/Project18-A-iOS/wiki/20201117-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
