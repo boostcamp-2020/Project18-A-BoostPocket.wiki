@@ -1,1 +1,1 @@
-S035 유시형 (sihyungyou) | S039 이승진 (devilzcough) | S054 조송주 (songjucho)
+S035 유시형 [@sihyungyou](http://github.com/sihyungyou) | S039 이승진 [@devilzcough](http://github.com/devilzcough) | S054 조송주 [@songjucho](http://github.com/songjucho) 
