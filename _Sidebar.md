@@ -6,12 +6,6 @@
 
 </details>
 
-<details><summary>데일리 스크럼 🗣</summary>
-
-- [`20.11.17 Day 2](https://github.com/boostcamp-2020/Project18-A-iOS/wiki/20201117-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-</details>
-
 <details><summary>프로젝트 상세</summary>
 
 - [기능정의서](https://docs.google.com/spreadsheets/d/19Urencx8R7EFYPD1Mnh1Hqx5l-yV6KTE54ZrKQ7p0JY/edit#gid=0)
@@ -24,9 +18,9 @@
 
 </details>
 
-<details><summary>스프린트 계획 회의</summary>
+<details><summary>스프린트 1주차</summary>
 
-- [-]()
+- [`20.11.17 데일리 스크럼](https://github.com/boostcamp-2020/Project18-A-iOS/wiki/20201117-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
