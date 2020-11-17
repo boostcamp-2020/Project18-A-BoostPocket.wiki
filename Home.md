@@ -1,1 +1,1 @@
-Welcome to the Project18-A-iOS wiki!
+Welcome to the Project18-A-BoostPocket wiki!
