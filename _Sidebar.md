@@ -37,7 +37,7 @@
 
 <details><summary>학습거리 📝</summary>
 
-- [-]()
+- [고민거리](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B3%A0%EB%AF%BC%EA%B1%B0%EB%A6%AC)
 
 </details>
 
