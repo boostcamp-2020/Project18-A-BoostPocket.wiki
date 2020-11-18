@@ -35,7 +35,11 @@
 
 ***
 
-### [개발 진행 상황]()
+<details><summary>개발 진행 상황</summary>
+
+- [2020.11.18]()
+
+</details>
 
 <details><summary>학습 📝</summary>
 
