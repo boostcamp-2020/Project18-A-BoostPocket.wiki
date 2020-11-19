@@ -24,6 +24,7 @@
 
 - [`20.11.17](https://github.com/boostcamp-2020/Project18-A-iOS/wiki/20201117-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [`20.11.18](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201118-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [`20.11.19](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201119-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
