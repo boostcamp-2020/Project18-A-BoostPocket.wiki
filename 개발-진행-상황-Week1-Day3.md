@@ -15,3 +15,4 @@ let image = UIImage(data: data ?? Data())
 
 ## 환율 API
 https://exchangeratesapi.io/
+[한국수출입은행 환율정보 API](https://www.koreaexim.go.kr/site/program/openapi/openApiView?menuid=001003002002001&apino=2&viewtype=C)
