@@ -12,3 +12,6 @@ guard let url = URL(string: urlString) else { return }
 let data = try? Data(contentsOf: url)
 let image = UIImage(data: data ?? Data())
 ```
+
+## 환율 API
+https://exchangeratesapi.io/
