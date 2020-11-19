@@ -39,6 +39,7 @@
 <details><summary>개발 진행 상황</summary>
 
 - [Week1-Day3](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-Week1-Day3)
+- [Week1-Day4](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-Week1-Day4)
 
 </details>
 
