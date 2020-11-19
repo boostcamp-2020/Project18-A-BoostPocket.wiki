@@ -7,5 +7,5 @@
 
 ### 📝 프로젝트 문서  
 - [기획서](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- [기능정의서](https://docs.google.com/spreadsheets/d/19Urencx8R7EFYPD1Mnh1Hqx5l-yV6KTE54ZrKQ7p0JY/edit#gid=0)
+- [기능정의서](https://docs.google.com/spreadsheets/d/19Urencx8R7EFYPD1Mnh1Hqx5l-yV6KTE54ZrKQ7p0JY/edit?usp=sharing)
 - [ERD](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/ERD)
