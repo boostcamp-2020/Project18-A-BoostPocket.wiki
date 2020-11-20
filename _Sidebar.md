@@ -1,12 +1,12 @@
 # BoostPocket 🏖
 
-<details><summary>🧑🏻‍💻 규칙 👩🏻‍💻</summary>
+<details><summary>🤝 규칙</summary>
 
 - [그라운드 룰](https://github.com/boostcamp-2020/Project18-A-iOS/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0%F0%9F%93%8C)
 
 </details>
 
-<details><summary>프로젝트 상세</summary>
+<details><summary>🔖 프로젝트 상세</summary>
 
 - [기능정의서](https://docs.google.com/spreadsheets/d/19Urencx8R7EFYPD1Mnh1Hqx5l-yV6KTE54ZrKQ7p0JY/edit?usp=sharing)
 - [프로젝트 기획서](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
@@ -14,13 +14,13 @@
 
 </details>
 
-<details><summary>회의</summary>
+<details><summary>📝 회의</summary>
 
 - [1주차 발표준비]()
 
 </details>
 
-<details><summary>스프린트 1주차</summary>
+<details><summary>🏃 스프린트 1주차</summary>
 
 - [`20.11.17](https://github.com/boostcamp-2020/Project18-A-iOS/wiki/20201117-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [`20.11.18](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201118-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -29,7 +29,7 @@
 
 </details>
 
-<details><summary>팀 회고</summary>
+<details><summary>🗣 팀 회고</summary>
 
 - [1주차]()
 
@@ -37,21 +37,21 @@
 
 ***
 
-<details><summary>개발 진행 상황</summary>
+<details><summary>📱 개발 진행 상황</summary>
 
 - [Week1-Day3](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-Week1-Day3)
 - [Week1-Day4](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-Week1-Day4)
 
 </details>
 
-<details><summary>학습 📝</summary>
+<details><summary>✍ 학습</summary>
 
 - [고민거리](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B3%A0%EB%AF%BC%EA%B1%B0%EB%A6%AC)
 - [읽을거리](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EC%9D%BD%EC%9D%84%EA%B1%B0%EB%A6%AC)
 
 </details>
 
-<details><summary>Trouble Shooting</summary>
+<details><summary>⁉ Trouble Shooting</summary>
 
 - [-]()
 
