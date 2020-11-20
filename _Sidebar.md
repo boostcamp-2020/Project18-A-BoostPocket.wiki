@@ -16,7 +16,7 @@
 
 <details><summary>회의</summary>
 
-- [-]()
+- [1주차 발표준비]()
 
 </details>
 
