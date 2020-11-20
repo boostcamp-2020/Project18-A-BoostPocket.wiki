@@ -31,7 +31,7 @@
 
 <details><summary>🗣 팀 회고</summary>
 
-- [1주차]()
+- [1주차](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
