@@ -51,7 +51,7 @@
 
 </details>
 
-<details><summary>⁉ Trouble Shooting</summary>
+<details><summary>❓ Trouble Shooting</summary>
 
 - [-]()
 
