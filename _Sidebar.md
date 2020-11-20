@@ -31,7 +31,7 @@
 
 <details><summary>팀 회고</summary>
 
-- [-]()
+- [1주차]()
 
 </details>
 
