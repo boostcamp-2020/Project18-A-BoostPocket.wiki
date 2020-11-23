@@ -63,6 +63,6 @@
 
 <details><summary>❓ Trouble Shooting</summary>
 
-- [-]()
+- [Trouble Shooting](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/Trouble-Shooting)
 
 </details>
