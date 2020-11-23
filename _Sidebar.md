@@ -17,6 +17,7 @@
 <details><summary>📝 회의</summary>
 
 - [1주차 발표준비](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%A4%80%EB%B9%84)
+- [2주차 스프린트회의]()
 
 </details>
 
