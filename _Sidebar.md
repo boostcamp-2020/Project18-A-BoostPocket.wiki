@@ -20,7 +20,7 @@
 
 </details>
 
-<details><summary>🏃 스프린트 1주차</summary>
+<details><summary>🏃 1주차 데일리스크럼</summary>
 
 - [`20.11.17](https://github.com/boostcamp-2020/Project18-A-iOS/wiki/20201117-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [`20.11.18](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201118-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -29,7 +29,7 @@
 
 </details>
 
-<details><summary>🏃 스프린트 2주차</summary>
+<details><summary>🏃 2주차 데일리스크럼</summary>
 
 - [`20.11.23](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201123-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
