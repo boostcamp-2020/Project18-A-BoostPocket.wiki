@@ -73,6 +73,7 @@
 
 <details><summary>❓ Trouble Shooting</summary>
 
-- [Trouble Shooting](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/Trouble-Shooting)
+- [국가 목록이 중복현상](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B5%AD%EA%B0%80%EB%AA%A9%EB%A1%9D%ED%99%94%EB%A9%B4---%EA%B5%AD%EA%B0%80%EC%A0%95%EB%B3%B4-%EC%A4%91%EB%B3%B5%ED%98%84%EC%83%81)
+- [코어데이터 : must have a valid NSEntityDescription 에러](https://www.notion.so/class-must-have-a-valid-NSEntityDescription-edb1addcf2874514a853697584fcb608)
 
 </details>
