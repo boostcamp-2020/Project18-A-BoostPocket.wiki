@@ -35,6 +35,7 @@
 - [`20.11.23](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201123-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [`20.11.24](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201124-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [`20.11.25](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201125-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [`20.11.26](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201126-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
