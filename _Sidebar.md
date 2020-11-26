@@ -74,6 +74,9 @@
 <details><summary>❓ Trouble Shooting</summary>
 
 - [국가 목록 중복현상](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B5%AD%EA%B0%80%EB%AA%A9%EB%A1%9D%ED%99%94%EB%A9%B4---%EA%B5%AD%EA%B0%80%EC%A0%95%EB%B3%B4-%EC%A4%91%EB%B3%B5%ED%98%84%EC%83%81)
+- [테이블 뷰 중복 셀 문제](https://www.notion.so/f9d4b810097e4612890848b094a8e351)
 - [코어데이터 : must have a valid NSEntityDescription 에러](https://www.notion.so/class-must-have-a-valid-NSEntityDescription-edb1addcf2874514a853697584fcb608)
+- [코어데이터 충돌로 인한 앱 크래시 현상](https://www.notion.so/a49f89fae6c74aa9aa0835a5b34d1640)
+- [코어데이터 <-> 스위프트 데이터타입 매핑](https://www.notion.so/859a69900e3b43a1b77f38803974fa10)
 
 </details>
