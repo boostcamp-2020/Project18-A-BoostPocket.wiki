@@ -63,6 +63,11 @@
 - [고민거리](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EA%B3%A0%EB%AF%BC%EA%B1%B0%EB%A6%AC)
 - [읽을거리](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EC%9D%BD%EC%9D%84%EA%B1%B0%EB%A6%AC)
 - [TDD](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/TDD)
+- [CoreData](https://www.notion.so/CoreData-c024fcbecb45466ca2f2f201098879c1)
+- [UnitTesting CoreData](https://www.notion.so/CoreData-a0543bd426b44658b1fc9cde043e7dc0)
+- [테스트 가능한 네트워크모델](https://www.notion.so/6893059ab12040fabb8b1f64173a0906)
+- [CI 입문기](https://www.notion.so/CI-Github-Action-eae9f5d6bec54c96b41c9bc26649a67e)
+- [DiffableDataSource 적용해보기](https://www.notion.so/DiffableDataSource-985e267b5304423b9ba489fda65d87e8)
 
 </details>
 
