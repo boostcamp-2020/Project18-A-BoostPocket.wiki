@@ -1,12 +1,12 @@
 ## TravelListViewModel 기능 구현
 - TravelListViewModel 테스트 및 메소드 구현
     - numberOfItem, cellForItemAt, needFetchItems, deleteTravel
-- persistenceManager의 travel fetch 시 startDate를 기준으로 정렬하도록 구현
+- persistenceManager의 travel fetch 시 `startDate`를 기준으로 정렬하도록 구현
 
 <br>
 
 ## 여행 목록 화면 구현
-- 랜덤하게 사용될 커버 사진 Assets 에 추가
+- 랜덤하게 사용될 커버 사진 `Assets` 에 추가
     - 추후에 추가 예정 (중복 방지)
 ### TravelListCollectionView
 - 여행 목록에 사용될 CollectionView cell xib 로 생성
