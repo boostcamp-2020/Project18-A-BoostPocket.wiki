@@ -76,6 +76,7 @@
 - [테스트 가능한 네트워크모델](https://www.notion.so/6893059ab12040fabb8b1f64173a0906)
 - [CI 입문기](https://www.notion.so/CI-Github-Action-eae9f5d6bec54c96b41c9bc26649a67e)
 - [DiffableDataSource 적용해보기](https://www.notion.so/DiffableDataSource-985e267b5304423b9ba489fda65d87e8)
+- [테스트코드 커버리지 측정하기](https://www.notion.so/b677bd92cb8544ac8dec8071dacb3c9c)
 
 </details>
 
