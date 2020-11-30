@@ -94,5 +94,6 @@
 - [코어데이터 : must have a valid NSEntityDescription 에러](https://www.notion.so/class-must-have-a-valid-NSEntityDescription-edb1addcf2874514a853697584fcb608)
 - [코어데이터 충돌로 인한 앱 크래시 현상](https://www.notion.so/a49f89fae6c74aa9aa0835a5b34d1640)
 - [코어데이터 <-> 스위프트 데이터타입 매핑](https://www.notion.so/859a69900e3b43a1b77f38803974fa10)
+- [-](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EC%97%AC%ED%96%89-%EB%AA%A9%EB%A1%9D-%ED%99%94%EB%A9%B4-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EB%B2%84%ED%8A%BC-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EC%A0%81%EC%9A%A9-%EB%B2%84%EA%B7%B8)
 
 </details>
