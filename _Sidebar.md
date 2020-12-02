@@ -89,6 +89,7 @@
 - [CI 입문기](https://www.notion.so/CI-Github-Action-eae9f5d6bec54c96b41c9bc26649a67e)
 - [DiffableDataSource 적용해보기](https://www.notion.so/DiffableDataSource-985e267b5304423b9ba489fda65d87e8)
 - [테스트코드 커버리지 측정하기](https://www.notion.so/b677bd92cb8544ac8dec8071dacb3c9c)
+- [비동기처리에 대한 유닛테스트](https://www.notion.so/b221bb682744488093eeb45c6b1f901b)
 
 </details>
 
