@@ -91,6 +91,7 @@
 - [DiffableDataSource 적용해보기](https://www.notion.so/DiffableDataSource-985e267b5304423b9ba489fda65d87e8)
 - [테스트코드 커버리지 측정하기](https://www.notion.so/b677bd92cb8544ac8dec8071dacb3c9c)
 - [비동기처리에 대한 유닛테스트](https://www.notion.so/b221bb682744488093eeb45c6b1f901b)
+- [앱 배포하기](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0!)
 
 </details>
 
