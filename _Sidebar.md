@@ -1,4 +1,4 @@
-# BoostPocket ✈
+# BoostPocket 🏖
 
 <details><summary>🤝 규칙</summary>
 
