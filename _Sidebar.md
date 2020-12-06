@@ -109,5 +109,5 @@
 - [코어데이터 <-> 스위프트 데이터타입 매핑](https://www.notion.so/859a69900e3b43a1b77f38803974fa10)
 - [여행 목록 화면 레이아웃 버튼 애니메이션 적용 버그](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/%EC%97%AC%ED%96%89-%EB%AA%A9%EB%A1%9D-%ED%99%94%EB%A9%B4-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EB%B2%84%ED%8A%BC-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EC%A0%81%EC%9A%A9-%EB%B2%84%EA%B7%B8)
 - [PersistenceManager 네트워크 통신 테스트 관련 이슈](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/PersistenceManager-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B4%80%EB%A0%A8-%EC%9D%B4%EC%8A%88)
-- [Cocoapod ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES 에러](https://www.notion.so/ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES-74c6df6cd7924d9e9e9e30b103a8fb02)
+
 </details>
