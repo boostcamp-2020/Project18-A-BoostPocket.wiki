@@ -55,6 +55,7 @@
 <details><summary>🏃 4주차 데일리스크럼</summary>
 
 - [`20.12.07](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201207-데일리-스크럼)
+- [`20.12.08](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201208-데일리-스크럼)
 
 </details>
 
