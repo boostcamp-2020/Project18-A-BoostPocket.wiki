@@ -89,8 +89,9 @@
 - [Week3-Day2](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201201-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
 - [Week3-Day3](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201202-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
 - [Week3-Day4](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201203-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
-- [Week4-Day1](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201208-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
-- [Week4-Day2](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201209-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
+- [Week4-Day1](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201207-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
+- [Week4-Day2](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201208-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
+- [Week4-Day3](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201209-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9)
 
 </details>
 
