@@ -143,7 +143,7 @@ extension ReportPieChartView: CAAnimationDelegate {
 
 ### 결과
 
-<img src="https://i.imgur.com/VqO8HGD.png" width=300>
+<img src="https://i.imgur.com/5pF7HZq.png" width=300>
 
 - 레이블에 항목명도 추가해야 한다.
 - 레이어와 Core Animation에 대한 학습이 필요하다.
