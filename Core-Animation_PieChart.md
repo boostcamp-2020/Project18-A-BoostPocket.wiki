@@ -137,7 +137,7 @@ extension ReportPieChartView: CAAnimationDelegate {
     - UILabel을 생성하고 text를 설정하고 constraint를 잡아준다.
     - 레이블이 위치하게 될 방향을 알고 있으므로, 각각의 x, y 좌표로부터 center를 빼준 값을 centerAnchor로 잡아주면 된다.
 
-<img src="https://i.imgur.com/ZMrlesu.png" width=500>
+<img src="https://i.imgur.com/5C5dmiS.png" width=800>
 
 <br>
 
