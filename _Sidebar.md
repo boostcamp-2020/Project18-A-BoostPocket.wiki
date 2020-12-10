@@ -57,6 +57,7 @@
 - [`20.12.07](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201207-데일리-스크럼)
 - [`20.12.08](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201208-데일리-스크럼)
 - [`20.12.09](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201209-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [`20.12.10](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201210-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
