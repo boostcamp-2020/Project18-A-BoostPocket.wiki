@@ -20,6 +20,7 @@
 - [2주차 스프린트 계획회의](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/2주차-스프린트-계획회의)
 - [3주차 스프린트 계획회의](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/3주차-스프린트-계획회의)
 - [4주차 스프린트 계획회의](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98)
+- [5주차 스프린트 계획회의](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98)
 
 </details>
 
