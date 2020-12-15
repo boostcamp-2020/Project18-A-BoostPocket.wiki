@@ -66,6 +66,7 @@
 <details><summary>🏃 5주차 데일리스크럼</summary>
 
 - [`20.12.14](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201214-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [`20.12.15](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/20201215-데일리-스크럼)
 
 </details>
 
