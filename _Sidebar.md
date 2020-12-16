@@ -127,6 +127,7 @@
 - [TableView에 Pull to Refresh 적용하기](https://www.notion.so/Pull-To-Refresh-e1f0806a26e64fa5b10cab5a9696e29a)
 - [Floating Action Button 직접 만들어보기](https://www.notion.so/Floating-Action-Button-3c3627cb60c340328be3151eefd9eb4d)
 - [Core Animation-PieChart 구현하기](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/Core-Animation_PieChart)
+- [Core Animation-LaunchScreen 구현하기](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/Core-Animation-LaunchScreen-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 
 </details>
 
