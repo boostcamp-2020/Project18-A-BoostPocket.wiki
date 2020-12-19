@@ -132,6 +132,7 @@
 - [Floating Action Button 직접 만들어보기](https://www.notion.so/Floating-Action-Button-3c3627cb60c340328be3151eefd9eb4d)
 - [Core Animation-PieChart 구현하기](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/Core-Animation_PieChart)
 - [Core Animation-LaunchScreen 구현하기](https://github.com/boostcamp-2020/Project18-A-BoostPocket/wiki/Core-Animation-LaunchScreen-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
+- [UIView.animate에 대한 테스트 작성해보기](https://www.notion.so/UIView-animate-975a0c956d48416faf1d3646af5fd49e)
 
 </details>
 
